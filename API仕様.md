@@ -1,6 +1,8 @@
 APIの仕様をまとめておく．
 
 ## Get Timeline
+### METHOD
+`GET`
 ### URL
 `/home_timeline`
 
